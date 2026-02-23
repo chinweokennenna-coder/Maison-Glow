@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Maison Glow</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            background-color: #f8f5f2;
+            color: #333;
+        }
+
+        header {
+            background-color: #000;
+            color: gold;
+            padding: 20px;
+            text-align: center;
+            letter-spacing: 3px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+            background-color: #e8dfd8;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .btn {
+            background-color: black;
+            color: gold;
+            padding: 12px 25px;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 20px;
+        }
+
+        .section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .products {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .product {
+            background: white;
+            padding: 20px;
+            width: 250px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    MAISON GLOW
+    <p>Where Radiance Meets Style</p>
+</header>
+
+<section class="hero">
+    <h1>Discover Your Signature Glow</h1>
+    <p>Premium skincare & elegant fashion accessories.</p>
+    <a href="#" class="btn">Shop Now</a>
+</section>
+
+<section class="section">
+    <h2>Our Collections</h2>
+    <div class="products">
+        <div class="product">
+            <h3>Glow Radiance Serum</h3>
+            <p>Hydrate. Brighten. Illuminate.</p>
+            <p>€25</p>
+        </div>
+
+        <div class="product">
+            <h3>Luxe Statement Bag</h3>
+            <p>Timeless elegance for every look.</p>
+            <p>€45</p>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <h2>About Maison Glow</h2>
+    <p>Maison Glow is a modern beauty and fashion brand dedicated to enhancing your natural radiance and elevating your style with timeless accessories.</p>
+</section>
+
+<footer>
+    © 2026 Maison Glow | Follow us on Instagram
+</footer>
+
+</body>
+</html>
